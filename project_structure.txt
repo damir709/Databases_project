@@ -1,0 +1,18 @@
+project/
+│
+├── index.php
+│
+├── students/
+│   ├── index.php
+│
+├── employers/
+│   ├── index.php
+│
+├── coordinators/
+│   ├── index.php
+|
+├── sql/
+    └── ProjectDDL.sql
+    └── ProjectDML.sql
+
+The project was originally going to use a css page, but the styling has been baked into the main index page.
