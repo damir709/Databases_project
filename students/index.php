@@ -55,7 +55,7 @@ WHERE w.S_ID = $studentID
 $workTerms = $pdo->query($workTermsQuery);
 ?>
 <!-- HTML to display each of the tables
- For each query, display the data fields that are relevant, and fetch the corresponding rows
+ For each query, display the data fields that are relevant, and fetch the corresponding rows -->
 <!DOCTYPE html>
 <html>
 <head>
